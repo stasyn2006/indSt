@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="150.0" prefWidth="400.0" stylesheets="@my.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo.EditController">
+
+   <left>
+      <VBox spacing="20">
+         <padding><Insets bottom="20" left="20" right="20" top="20" /></padding>
+         <children>
+            <Label text="ПІП:" />
+            <Label text="Телефон:" />
+         </children>
+      </VBox>
+   </left>
+
+   <center>
+      <VBox spacing="20">
+         <padding><Insets bottom="20" left="20" right="20" top="20" /></padding>
+         <children>
+            <TextField fx:id="txtPip" />
+            <TextField fx:id="txtPhone" />
+         </children>
+      </VBox>
+   </center>
+
+   <right>
+      <VBox spacing="20">
+         <padding><Insets bottom="20" left="20" right="20" top="20" /></padding>
+         <children>
+            <Button fx:id="btnSave" onAction="#save" text="Зберегти" />
+            <Button onAction="#closeWindow" text="Відмінити" />
+         </children>
+      </VBox>
+   </right>
+
+</BorderPane>

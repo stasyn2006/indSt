@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefHeight="600.0" prefWidth="600.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo.HelloController">
+
+   <children>
+
+
+      <HBox prefHeight="100.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <children>
+
+            <Button fx:id="btnAdd" onAction="#openNewWindow" prefHeight="40.0" prefWidth="140.0" text="Додати">
+               <HBox.margin>
+                  <Insets bottom="30" left="30" right="30" top="30" />
+               </HBox.margin>
+            </Button>
+
+            <Button fx:id="btnEdit" onAction="#edit" prefHeight="40.0" prefWidth="140.0" text="Редагувати">
+               <HBox.margin>
+                  <Insets bottom="30" left="30" right="30" top="30" />
+               </HBox.margin>
+            </Button>
+
+            <Button fx:id="btnDelete" onAction="#delete" prefHeight="40.0" prefWidth="140.0" text="Видалити">
+               <HBox.margin>
+                  <Insets bottom="30" left="30" right="30" top="30" />
+               </HBox.margin>
+            </Button>
+
+         </children>
+      </HBox>
+
+
+      <AnchorPane prefHeight="100.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="30" right="30" />
+         </VBox.margin>
+         <children>
+            <TextField fx:id="txtSearch" prefHeight="40.0" prefWidth="310.0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="230" />
+
+            <Button fx:id="btnSearch" layoutY="26" onAction="#search" prefHeight="40.0" prefWidth="140.0" text="Пошук" AnchorPane.rightAnchor="0" />
+         </children>
+      </AnchorPane>
+
+
+      <AnchorPane prefHeight="300.0" prefWidth="600.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="30" right="30" />
+         </VBox.margin>
+
+         <children>
+            <TableView fx:id="table" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+               <columns>
+                  <TableColumn fx:id="colPip" prefWidth="200" text="ПІП" />
+                  <TableColumn fx:id="colPhone" prefWidth="200" text="Номер" />
+               </columns>
+
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
+
+            </TableView>
+         </children>
+      </AnchorPane>
+
+
+      <AnchorPane prefHeight="100.0" prefWidth="600.0">
+         <VBox.margin>
+            <Insets bottom="30" left="30" right="30" />
+         </VBox.margin>
+
+         <children>
+
+            <Label text="Кількість записів" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" />
+
+            <Button fx:id="btnOth" layoutY="10" onAction="#openNewWindowOtherLabs" prefHeight="60.0" prefWidth="140.0" text="Other Labs" AnchorPane.rightAnchor="0" />
+         </children>
+      </AnchorPane>
+
+   </children>
+</VBox>

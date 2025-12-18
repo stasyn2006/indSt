@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="700.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo.OtherLabs">
+
+   <top>
+      <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Other Labs: блоки з зображенням, Практична 6 та Практична 7" BorderPane.alignment="CENTER" />
+   </top>
+
+   <center>
+      <VBox spacing="20">
+         <padding>
+            <Insets bottom="10" left="10" right="10" top="10" />
+         </padding>
+         <children>
+
+            <!-- Блок 1: Зображення -->
+            <TitledPane text="lab_5">
+               <content>
+                  <HBox alignment="CENTER_LEFT" spacing="10">
+                     <children>
+                        <ImageView fx:id="imageView" fitHeight="150.0" fitWidth="200.0" preserveRatio="true">
+                           <image>
+                              <Image url="@1.png" />
+                           </image></ImageView>
+                        <VBox spacing="10">
+                           <children>
+                              <Label fx:id="text" text="Натисніть кнопку, щоб змінити картинку" />
+                              <Button fx:id="choose" onAction="#changeLabel" text="Змінити картинку" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </content>
+            </TitledPane>
+
+            <!-- Блок 2: Практична робота №6 -->
+            <TitledPane text="lab_6">
+               <content>
+                  <VBox spacing="10">
+                     <children>
+                        <Label text="CheckBox:" />
+                        <HBox spacing="10">
+                           <children>
+                              <CheckBox fx:id="cb1" text="Варіант 1" />
+                              <CheckBox fx:id="cb2" text="Варіант 2" />
+                              <CheckBox fx:id="cb3" text="Варіант 3" />
+                              <CheckBox fx:id="cb4" text="Варіант 4" />
+                           </children>
+                        </HBox>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                           <children>
+                              <Label text="ChoiceBox:" />
+                              <ChoiceBox fx:id="choiceBox" />
+                           </children>
+                        </HBox>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                           <children>
+                              <Label text="ComboBox:" />
+                              <ComboBox fx:id="comboBox" />
+                           </children>
+                        </HBox>
+
+                        <VBox spacing="5">
+                           <children>
+                              <Label text="RadioButton:" />
+                              <HBox spacing="10">
+                                 <children>
+                                    <RadioButton fx:id="rb1" text="1" />
+                                    <RadioButton fx:id="rb2" text="2" />
+                                    <RadioButton fx:id="rb3" text="3" />
+                                    <RadioButton fx:id="rb4" text="4" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                           <children>
+                              <Button onAction="#checkAnswers" text="Перевірити відповіді" />
+                              <Label fx:id="lblResult" text="Результат: " />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </content>
+            </TitledPane>
+
+         </children>
+      </VBox>
+   </center>
+
+</BorderPane>
